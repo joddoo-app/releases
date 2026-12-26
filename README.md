@@ -1,8 +1,8 @@
 # JodDoo releases
 
-**กำลังพัฒนา พักการดาวน์โหลดชั่วคราว** จะเปิดให้โหลดอีกครั้งเมื่อพร้อม
+**กำลังพัฒนาให้ถูกต้องตามเงื่อนไขของ Google พักการดาวน์โหลดชั่วคราว** จะเปิดให้โหลดอีกครั้งเมื่อพร้อม
 
-**In development. Downloads are paused** and will open again when JodDoo is ready.
+**JodDoo is being updated to meet Google’s requirements. Downloads are paused** and will open again when it is ready.
 
 - เว็บไซต์และข่าวการเปิดให้โหลด: https://joddoo-app.github.io/
 
