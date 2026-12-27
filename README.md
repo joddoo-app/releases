@@ -1,8 +1,8 @@
 # JodDoo releases
 
-**กำลังพัฒนาให้ถูกต้องตามเงื่อนไขของ Android Auto พักการดาวน์โหลดชั่วคราว** จะเปิดให้โหลดอีกครั้งเมื่อพร้อม
+**กำลังปรับปรุง JodDoo พักการดาวน์โหลดไว้ก่อน** ยังไม่มีกำหนดเปิด
 
-**JodDoo is being updated to meet Android Auto’s requirements. Downloads are paused** and will open again when it is ready.
+**JodDoo is being improved. Downloads are paused.** There’s no reopening date yet.
 
 - เว็บไซต์และข่าวการเปิดให้โหลด: https://joddoo-app.github.io/
 
